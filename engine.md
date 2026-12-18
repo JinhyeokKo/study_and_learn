@@ -18,7 +18,7 @@
 
 ## 0.2 본문 읽기 전 필수 기초 용어 사전
 
-뒤쪽 챕터 곳곳에 반복 등장하는 공통 용어입니다. 처음 읽을 때 이 10가지만 감을 잡아두면 본문이 훨씬 수월하게 읽힙니다.
+뒤쪽 챕터 곳곳에 반복 등장하는 공통 용어다. 처음 읽을 때 이 10가지만 감을 잡아두면 본문이 훨씬 수월하게 읽힌다.
 
 | 용어 | 쉬운 의미 | 주로 등장하는 곳 |
 | :--- | :--- | :--- |
@@ -51,7 +51,7 @@
 
 ### ② 연료 · 연소 방식 (1차 분기)
 
-크게 **불꽃으로 점화하는 가솔린·LPG 계열**과 **고압 압축열로 자연 착화하는 디젤 계열**로 나뉩니다.
+크게 **불꽃으로 점화하는 가솔린·LPG 계열**과 **고압 압축열로 자연 착화하는 디젤 계열**로 나뉜다.
 
 | 계열 | 방식 | 핵심 특징 (한 줄 요약) |
 | :--- | :--- | :--- |
@@ -63,7 +63,7 @@
 
 ### ③ 밸브 구동 방식 (2차 분기)
 
-밸브가 **언제 열릴지(시기)** 를 바꾸는 기술과 **얼마나 깊이 열릴지(열림량)** 를 바꾸는 기술로 구분합니다.
+밸브가 **언제 열릴지(시기)** 를 바꾸는 기술과 **얼마나 깊이 열릴지(열림량)** 를 바꾸는 기술로 구분한다.
 
 | 방식 | 조절 대상 | 핵심 특징 |
 | :--- | :---: | :--- |
@@ -71,6 +71,8 @@
 | **Dual-VVT / Dual-CVVT** | 흡기 + 배기 **시기(타이밍)** | 흡·배기 양쪽 캠을 모두 제어해 밸브 오버랩·언더랩을 정밀 조절 |
 | **E-CVVT** | 밸브 **시기(타이밍)** | 오일 유압 대신 DC 모터 전류(듀티)로 구동해 응답성·시동성·배기가스 개선 |
 | **CVVL** | 흡기 밸브 **깊이(리프트)** | 스로틀 밸브 대신 밸브 열림 깊이로 공기량을 직접 조절해 펌핑 로스 저감 |
+
+---
 
 # 1. [공통] 차량 분류 · 엔진 기본 구조 · 4행정 이론
 
@@ -150,6 +152,134 @@
 | **하이브리드 (HEV)** | **스타트모터(6번)·알터네이터(10번)** 를 합친 통합 시동 발전기(HSG)를 쓰거나, 에어컨 컴프레셔·워터펌프를 전기로 구동 |
 | **전기차 (EV)** | 내연기관 부품 대부분이 사라지고 구동 모터, 인버터, 감속기, 고전압 배터리로 대체됨 |
 | **기통 수 차이** | 3기통(경차 1.0 등), V형 6기통(대형 세단·RV 3.5 등)도 기본 부품 원리는 같고 실린더·피스톤·인젝터 개수와 배치만 달라짐 |
+
+---
+
+## 1.5 실전 엔진룸 예시: 전자제어 센서·액추에이터 (2.0 T-GDi 기준)
+
+<img width="1137" height="539" alt="image" src="https://github.com/user-attachments/assets/edce1c6b-eb9f-4ed7-8faf-32b4500130e6" />
+
+> **기준 엔진:** 현대 LF 쏘나타 직렬 4기통 가솔린 터보 직분사(2.0 T-GDi)  
+> 1.2 도면이 엔진의 **기계적 뼈대**라면, 이 도면은 엔진을 제어하는 **전자 부품(센서·액추에이터)** 의 실제 배치도이다.
+
+### 두뇌 (제어)
+
+<img width="363" height="298" alt="image" src="https://github.com/user-attachments/assets/0aa3ed4b-7cd4-4fe4-a3b1-2a3875c30abb" />
+
+**ECM** (1번)
+- 각 센서 신호를 받아 연료 분사량·점화 시기를 계산하는 엔진 컴퓨터
+
+### 회전·위치 감지
+
+<img width="318" height="291" alt="image" src="https://github.com/user-attachments/assets/f2bdb4d3-34ee-4226-803c-988aba9a47ca" />
+<img width="344" height="249" alt="image" src="https://github.com/user-attachments/assets/e4a9a7a5-4cb7-4ad5-98b3-3499c5fb2da7" />
+<img width="324" height="235" alt="image" src="https://github.com/user-attachments/assets/d955882a-aefc-444f-84bd-caf3c5e69dc3" />
+
+**CKPS** (7번) / **CMPS** (8·9번)
+- 크랭크축·캠축의 회전 속도와 위치를 감지해 점화·분사 타이밍 결정
+
+### 공기·압력 감지
+
+<img width="325" height="293" alt="image" src="https://github.com/user-attachments/assets/4bc9eb31-093c-4639-9754-a33db4a971df" />
+<img width="344" height="275" alt="image" src="https://github.com/user-attachments/assets/cc17434e-a6f7-4aa1-8f42-1743a80d1f69" />
+
+**MAPS** (2·4번) / **IATS** (3번)
+- 흡입 공기 압력과 온도를 측정 (터보 엔진이라 맵 센서 2개 장착)
+
+### 스로틀 (전자식)
+
+<img width="354" height="313" alt="image" src="https://github.com/user-attachments/assets/333743d2-70c3-4c69-808f-46e34b2942d3" />
+<img width="296" height="283" alt="image" src="https://github.com/user-attachments/assets/784974e6-0f8d-4612-b8d5-e2cae6cc1b21" />
+
+**ETC 모듈·TPS** (6·20번) / **APS** (14번)
+- 가속 페달 신호(APS)를 받아 모터로 스로틀밸브를 열고 공회전까지 통합 제어
+
+### 연료·점화 (GDi)
+
+<img width="317" height="263" alt="image" src="https://github.com/user-attachments/assets/b9aabf31-5c9e-482d-8542-64f08cd8f508" />
+<img width="338" height="279" alt="image" src="https://github.com/user-attachments/assets/d4528489-0688-4e67-8ddd-dc46c1d9de57" />
+<img width="346" height="280" alt="image" src="https://github.com/user-attachments/assets/d32c8690-9881-49f5-b861-ff0cea06ea52" />
+
+**인젝터** (21번) / **점화 코일** (30번) / **RPS·압력조절밸브** (13·27번)
+- 고압 직분사 연료 압력을 측정·조절해 분사하고 4개 코일로 점화
+
+### 배기·온도·노킹
+
+<img width="337" height="276" alt="image" src="https://github.com/user-attachments/assets/91976ace-c451-40f5-be20-120ce02d5ab0" />
+<img width="337" height="275" alt="image" src="https://github.com/user-attachments/assets/d64c7f87-20a9-4dba-a380-e3a321fcb31d" />
+<img width="314" height="258" alt="image" src="https://github.com/user-attachments/assets/1ce7679d-adbe-4cd6-a51f-6f7550d59755" />
+<img width="307" height="269" alt="image" src="https://github.com/user-attachments/assets/44341000-0180-442e-86ae-8c10aa1899ad" />
+
+**산소 센서** (11·12번) / **ECTS** (5번) / **노크 센서** (10번)
+- 배기가스 산소량, 냉각수 온도, 비정상 폭발(노킹)을 감지해 연소 보정
+
+### 밸브·터보 제어
+
+<img width="342" height="282" alt="image" src="https://github.com/user-attachments/assets/4363cdd2-7387-40cd-b9ba-943f803eb47c" />
+<img width="327" height="263" alt="image" src="https://github.com/user-attachments/assets/d9ca08d2-a58e-4d75-84d3-d523832f5fab" />
+<img width="318" height="280" alt="image" src="https://github.com/user-attachments/assets/faff430a-dcae-42f3-bbcd-33dcceba1a45" />
+<img width="349" height="283" alt="image" src="https://github.com/user-attachments/assets/8202aad1-f2df-4ec1-b184-fb04650c2eaf" />
+
+**E-CVVT·OCV** (23·24번) / **EWGA·RCV** (25·26번)
+- 흡·배기 밸브 타이밍을 조절하고 터보 과급압을 전자식으로 제어
+
+### 연료탱크·증발가스(EVAP) (엔진 외부·환경 규제)
+
+<img width="361" height="294" alt="image" src="https://github.com/user-attachments/assets/1faa22a9-a4ac-46bf-9f36-1432f1da5125" />
+
+**FTPS** (15번) : 연료탱크 내부 압력을 측정해 증발가스 누출 여부 진단
+
+<img width="337" height="283" alt="image" src="https://github.com/user-attachments/assets/4252605a-6787-448b-a269-ae51b78a9b39" />
+
+**FLS** (16번) : 탱크에 남은 기름 양을 측정해 계기판 연료 게이지에 표시
+
+<img width="338" height="270" alt="image" src="https://github.com/user-attachments/assets/3c72c4cc-2cb1-4959-a5c4-20914c0586ff" />
+
+**PCSV** (22번) : 캐니스터에 모아둔 휘발유 증발가스를 엔진으로 보내 함께 태움
+
+<img width="339" height="271" alt="image" src="https://github.com/user-attachments/assets/b43b15f6-e108-4e99-9239-b3f01ee1b29d" />
+
+**CCV** (29번) : 증발가스 포집 장치(캐니스터)의 대기 통로를 여닫아 누출 점검
+
+### 보조 센서·세부 제어 (공조·효율 보정)
+
+<img width="302" height="246" alt="image" src="https://github.com/user-attachments/assets/08ec577b-9cd0-4824-85e6-08cca84a5a83" />
+
+**ATS** (17번) : 차량 앞 범퍼 쪽 바깥 공기 온도를 측정
+
+<img width="341" height="278" alt="image" src="https://github.com/user-attachments/assets/79a444b5-553a-488c-8c79-519a740a398f" />
+
+**OTS** (18번) : 밸브 타이밍 제어에 쓰이는 엔진오일의 온도를 측정
+
+<img width="305" height="247" alt="image" src="https://github.com/user-attachments/assets/883c2e3b-4d49-44a7-8657-0e92b881ff82" />
+
+**APT** (19번) : 에어컨 냉매 압력을 감지해 컴프레셔 작동과 냉각팬 속도 제어
+
+<img width="310" height="278" alt="image" src="https://github.com/user-attachments/assets/4d3b09ab-601a-4e73-be66-4c803b028f5e" />
+
+**VCMA** (28번) : 흡기 통로에 공기 소용돌이(와류)를 만들어 저속 연소 효율을 높임
+
+### 전원 스위치 (릴레이) (전기 회로)
+
+<img width="307" height="252" alt="image" src="https://github.com/user-attachments/assets/1c688965-a4cb-4825-8891-e485aae659b5" />
+
+**메인 릴레이** (31번) : 시동 시 ECM과 주요 엔진 제어 부품에 전원을 공급하는 스위치
+
+**연료 펌프 릴레이** (32번) : 연료 펌프에 전기를 넣어주거나 차단하는 스위치
+
+<img width="335" height="271" alt="image" src="https://github.com/user-attachments/assets/5ed85a61-d2f3-41e6-81d8-86dc0afc7f7a" />
+
+**E-CVVT 릴레이** (33번) : 전동식 E-CVVT 모터에 전원을 공급하는 스위치
+
+### 정비 진단 단자 (고장 코드 확인)
+
+<img width="345" height="278" alt="image" src="https://github.com/user-attachments/assets/42febe19-16ba-47ac-82d3-eb8bfcfcb2b9" />
+
+**DLC** (34번) : 실내 운전석 하단에 있으며, 정비소 스캐너(OBD-II)를 꽂는 단자
+
+<img width="345" height="278" alt="image" src="https://github.com/user-attachments/assets/a9f9ef14-f679-4de1-9e8d-0bd37232bcd4" />
+
+**다기능 체크 커넥터** (35번) : 엔진룸 점검 시 전용 장비를 연결하는 다기능 점검 단자
 
 ---
 
